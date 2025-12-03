@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=JadwalKerja
+comment1.params=tanggal\ shift
+comment1.target=JadwalKerja(java.time.LocalDate,\ Shift)
+comment2.params=
+comment2.target=java.time.LocalDate\ getTanggal()
+comment3.params=
+comment3.target=Shift\ getShift()
+comment4.params=
+comment4.target=java.lang.String\ toString()
+numComments=5

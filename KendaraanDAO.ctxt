@@ -1,0 +1,5 @@
+#BlueJ class context
+comment0.target=KendaraanDAO
+comment1.params=k
+comment1.target=void\ simpan(Kendaraan)
+numComments=2

@@ -1,0 +1,21 @@
+#BlueJ class context
+comment0.target=Sparepart
+comment1.params=kode\ nama\ harga\ stokMinimal\ stokAwal
+comment1.target=Sparepart(java.lang.String,\ java.lang.String,\ double,\ int,\ int)
+comment2.params=
+comment2.target=java.lang.String\ getKode()
+comment3.params=
+comment3.target=java.lang.String\ getNama()
+comment4.params=
+comment4.target=double\ getHarga()
+comment5.params=
+comment5.target=int\ getStok()
+comment6.params=qty
+comment6.target=void\ tambahStok(int)
+comment7.params=qty
+comment7.target=boolean\ kurangiStok(int)
+comment8.params=
+comment8.target=boolean\ isMenipis()
+comment9.params=
+comment9.target=java.lang.String\ toString()
+numComments=10

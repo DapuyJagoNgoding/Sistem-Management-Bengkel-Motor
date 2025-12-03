@@ -1,0 +1,5 @@
+#BlueJ class context
+comment0.target=TransaksiDAO
+comment1.params=t
+comment1.target=void\ simpan(Transaksi)
+numComments=2

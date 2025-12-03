@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=Booking
+comment1.params=pelanggan\ kendaraan\ tanggal\ jenisServis
+comment1.target=Booking(Pelanggan,\ Kendaraan,\ java.time.LocalDate,\ java.lang.String)
+comment2.params=
+comment2.target=java.lang.String\ toString()
+numComments=3

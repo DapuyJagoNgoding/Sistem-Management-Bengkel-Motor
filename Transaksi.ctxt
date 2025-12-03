@@ -1,0 +1,21 @@
+#BlueJ class context
+comment0.target=Transaksi
+comment1.params=servis\ totalBayar\ metode\ diskonPersen\ catatan
+comment1.target=Transaksi(Servis,\ double,\ MetodeBayar,\ double,\ java.lang.String)
+comment2.params=
+comment2.target=java.lang.String\ getId()
+comment3.params=
+comment3.target=Servis\ getServis()
+comment4.params=
+comment4.target=double\ getTotalBayar()
+comment5.params=
+comment5.target=MetodeBayar\ getMetode()
+comment6.params=
+comment6.target=double\ getDiskonPersen()
+comment7.params=
+comment7.target=java.lang.String\ getCatatan()
+comment8.params=
+comment8.target=java.time.LocalDate\ getTanggal()
+comment9.params=
+comment9.target=java.lang.String\ toString()
+numComments=10

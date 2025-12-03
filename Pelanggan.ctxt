@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=Pelanggan
+comment1.params=nama\ kontak
+comment1.target=Pelanggan(java.lang.String,\ java.lang.String)
+comment2.params=
+comment2.target=java.lang.String\ getId()
+comment3.params=
+comment3.target=java.lang.String\ getNama()
+comment4.params=
+comment4.target=java.lang.String\ getKontak()
+comment5.params=
+comment5.target=java.util.List\ getKendaraan()
+comment6.params=
+comment6.target=int\ getPoinLoyalty()
+comment7.params=poin
+comment7.target=void\ tambahPoinLoyalty(int)
+comment8.params=
+comment8.target=java.lang.String\ toString()
+numComments=9

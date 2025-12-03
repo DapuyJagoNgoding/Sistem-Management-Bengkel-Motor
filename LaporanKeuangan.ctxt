@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=LaporanKeuangan
+comment1.params=pendapatan\ jumlahServis\ penjualanSparepartQty
+comment1.target=LaporanKeuangan(double,\ int,\ int)
+comment2.params=
+comment2.target=java.lang.String\ toString()
+numComments=3

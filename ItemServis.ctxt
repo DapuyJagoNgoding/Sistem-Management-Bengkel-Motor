@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=ItemServis
+comment1.params=sparepart\ qty
+comment1.target=ItemServis(Sparepart,\ int)
+comment2.params=
+comment2.target=Sparepart\ getSparepart()
+comment3.params=
+comment3.target=int\ getQty()
+numComments=4
